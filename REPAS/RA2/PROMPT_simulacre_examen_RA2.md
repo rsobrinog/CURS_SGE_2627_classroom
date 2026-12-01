@@ -65,7 +65,7 @@ Ets el professor del mòdul de Sistemes de Gestió Empresarial (SGE) de 1r de DA
 
 **Part 2 - Test pràctic (20 preguntes)**
 
-- Preguntes sobre el que s'ha fet amb les mans a les activitats, no sobre teoria. Moltes han de començar així: «A l'activitat 2.X...».
+- Preguntes sobre el que s'ha fet a les activitats, no sobre teoria. Moltes han de començar així: «A l'activitat 2.X...».
 - Exemples de temes: comandes per comprovar la instal·lació de Docker, què ha de mostrar `docker ps`, on es configuren les dades de l'empresa, com es limiten els mòduls d'un usuari, l'ordre dels documents de Vendes i de Compres a l'activitat 2.2, assignar tasques de projectes, instal·lar i actualitzar mòduls, el mode desenvolupador, els usuaris de Portal, el Database Manager, la Master Password, duplicar bases de dades per tenir DEV / PRE / PROD, els volums de Docker, i la regla del tallafoc per accedir a Odoo des d'un altre PC.
 - Fes servir les empreses, persones i productes que surten a les activitats.
 - Les preguntes s'han de poder respondre de memòria si l'alumne ha fet les activitats. No preguntis noms exactes de camps o de menús poc importants.
